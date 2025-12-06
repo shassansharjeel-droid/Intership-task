@@ -1,0 +1,77 @@
+/* WeatherCard.css - Component-specific styles for WeatherCard */
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  max-width: 300px;
+  width: 100%;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.weather-card h2 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.weather-card p {
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+.weather-icon {
+  width: 80px;
+  height: 80px;
+  margin: 10px 0;
+}
+
+.temperature {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.description {
+  text-transform: capitalize;
+  font-style: italic;
+}
+
+.weather-details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+.weather-details p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive design for WeatherCard */
+@media (max-width: 600px) {
+  .weather-card {
+    padding: 15px;
+  }
+
+  .weather-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .temperature {
+    font-size: 2rem;
+  }
+
+  .weather-details {
+    flex-direction: column;
+    gap: 5px;
+  }
+}

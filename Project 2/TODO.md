@@ -1,0 +1,2 @@
+- [ ] Replace '../bg1.jpg' with '../pic1.jpg' in #home::before rule in style.css
+- [ ] Replace '../bg.jpg' with '../pic2.jpg' in #client-section::before rule in style.css
